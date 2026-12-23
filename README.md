@@ -6,18 +6,18 @@ voi myöhemmin verrata pörssisähkön tuntihintoihin.
 <!-- SUMMARY_START -->
 ### 📊 Latausdatan yhteenveto
 
-_Päivitetty automaattisesti: 23.12.2026 klo 01:45 (UTC)_
+_Päivitetty automaattisesti: 23.12.2026 klo 02:01 (UTC)_
 
 _Kustannus lasketaan varttitasolla (15 min) todellista kulutusta vastaan, samalla tavalla kuin sähköyhtiö laskuttaa 1.10.2025 alkaen - ei tunnin sisäisten varttien tasapainoista keskiarvoa._
 
 _Energialukujen skaalaus kalibroitiin 28.8.2026 tunnettua mittarilukemaa vasten (ks. goe_logger.py:n kommentit)._
 
-- **Yhteensä ladattu:** 1274.3 kWh (28.08.2026 – 23.12.2026)
-- **Viimeiset 24 h:** 14.19 kWh
-- **Viimeiset 7 vrk:** 80.49 kWh
-- **Keskiarvo / vrk:** 10.97 kWh
+- **Yhteensä ladattu:** 1276.4 kWh (28.08.2026 – 23.12.2026)
+- **Viimeiset 24 h:** 16.26 kWh
+- **Viimeiset 7 vrk:** 82.55 kWh
+- **Keskiarvo / vrk:** 10.98 kWh
 
-- **Pörssisähkön kustannus (spot + marginaali 0.39 snt/kWh + ALV 25.5%):** 36.54 € (2.87 snt/kWh, kulutuspainotettu keskihinta)
+- **Pörssisähkön kustannus (spot + marginaali 0.39 snt/kWh + ALV 25.5%):** 36.60 € (2.87 snt/kWh, kulutuspainotettu keskihinta)
   <br>_josta pelkkä spot-hinta (ilman marginaalia/ALV:tä): 1.89 snt/kWh_
 
 ![Latausdata](summary_chart.png)
